@@ -2,7 +2,7 @@
 
 Quickly find and open pages from your Oracle APEX navigation menu and pin frequently used pages as favorites.
 
-<!-- Add ![Demo](./navigation-palette.gif) when the GIF is available. -->
+![Navigation Palette in Oracle APEX showing page search and a pinned favorite](./navigation-palette.gif)
 
 ---
 
@@ -18,7 +18,7 @@ Quickly find and open pages from your Oracle APEX navigation menu and pin freque
 
 ## ⚠️ Requirements
 
-- Oracle APEX 26.1 with Universal Theme.
+- Oracle APEX 26.1 or later.
 - An APEX navigation menu that renders the page links to include in the palette.
 - An authenticated session for the supplied plug-in configuration.
 
