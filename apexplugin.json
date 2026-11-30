@@ -20,7 +20,7 @@
     "url": "https://github.com/medezzinmh/apex-navigation-palette.git"
   },
   "oracle": {
-    "versions": [],
+    "versions": ["12.1.0.2","19.0.0.0"],
     "apex": {
       "versions": ["26.1"],
       "plugin": {
